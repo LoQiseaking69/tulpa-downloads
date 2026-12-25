@@ -1,7 +1,8 @@
 # Tulpa downloads
 
-Official builds of [Tulpa](https://tulpa-website.vercel.app/), Tulpa Field and LoQi, from HermiTech Holdings LLC.
+Official builds of [Tulpa](https://tulpa-website.vercel.app/), Tulpa Field and LoQi, from HermiTech.
 This repository holds release files only. The source code isn't here.
+Buying a license or support: [HermiTech](https://hermi-tech-web.vercel.app/pages/marketplace). [Privacy](https://hermi-tech-web.vercel.app/pages/legal/privacy) · [Terms](https://hermi-tech-web.vercel.app/pages/legal/terms) · [Report a security problem](https://hermi-tech-web.vercel.app/pages/legal/security)
 
 | Product | Latest | Platforms |
 |---|---|---|
